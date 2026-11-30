@@ -101,7 +101,7 @@ pnpm cms
 
 ## 本地启动
 
-需要 **Node.js ≥ 22.20.0** 和 **pnpm 10.28.2**（以 [package.json](./package.json) 为准）。
+需要 **Node.js ≥ 26.13.1** 和 **pnpm 12.23.0**（以 [package.json](./package.json) 为准）。
 
 ```bash
 git clone https://github.com/cosZone/astro-koharu.git

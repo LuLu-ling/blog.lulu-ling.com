@@ -4,9 +4,10 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
+import { parse, stringify } from 'yaml';
 
 const packageJson = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
-const workspaceYaml = readFileSync(new URL('../pnpm-workspace.yaml', import.meta.url), 'utf8');
+const workspaceConfig = parse(readFileSync(new URL('../pnpm-workspace.yaml', import.meta.url), 'utf8'));
 
 test('cms:install honors workspace build approvals and shares the root lockfile', () => {
   const root = mkdtempSync(path.join(os.tmpdir(), 'koharu-workspace-'));
@@ -23,7 +24,16 @@ test('cms:install honors workspace build approvals and shares the root lockfile'
         scripts: { 'cms:install': packageJson.scripts['cms:install'] },
       }),
     );
-    writeFileSync(path.join(root, 'pnpm-workspace.yaml'), `${workspaceYaml}\nonlyBuiltDependencies:\n  - ${packageName}\n`);
+    writeFileSync(
+      path.join(root, 'pnpm-workspace.yaml'),
+      stringify({
+        ...workspaceConfig,
+        allowBuilds: {
+          ...workspaceConfig.allowBuilds,
+          [`${packageName}@file:${packageName}-1.0.0.tgz`]: true,
+        },
+      }),
+    );
     writeFileSync(
       path.join(root, 'build-fixture', 'package.json'),
       JSON.stringify({

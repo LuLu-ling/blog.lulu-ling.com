@@ -4,6 +4,7 @@
 !deploy/editor/Dockerfile
 !deploy/editor/package.json
 !deploy/editor/pnpm-lock.yaml
+!deploy/editor/pnpm-workspace.yaml
 !src/
 !src/features/
 !src/features/editor/

@@ -95,7 +95,7 @@ Open `http://localhost:4322`, select a post in the CMS, and edit and save it in 
 
 ## Local setup
 
-Requires **Node.js ≥ 22.20.0** and **pnpm 10.28.2**; [package.json](../package.json) is the source of truth.
+Requires **Node.js ≥ 26.13.1** and **pnpm 12.23.0**; [package.json](../package.json) is the source of truth.
 
 ```bash
 git clone https://github.com/cosZone/astro-koharu.git

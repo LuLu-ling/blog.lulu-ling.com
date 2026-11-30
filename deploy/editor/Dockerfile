@@ -1,10 +1,10 @@
 # syntax=docker/dockerfile:1
-FROM node:22-alpine
+FROM node:26.13.1-alpine
 WORKDIR /app
 
-RUN corepack enable && corepack prepare pnpm@10.28.2 --activate
-COPY deploy/editor/package.json deploy/editor/pnpm-lock.yaml ./
-RUN pnpm install --frozen-lockfile --prod --ignore-scripts
+RUN npm install --global pnpm@12.23.0
+COPY deploy/editor/package.json deploy/editor/pnpm-lock.yaml deploy/editor/pnpm-workspace.yaml ./
+RUN pnpm install --frozen-lockfile --prod
 
 # Keep the source layout for relative imports without including the blog, CMS, or their dependencies.
 COPY src/features/editor/server/public-url.ts src/features/editor/server/og-service.ts src/features/editor/server/http.ts ./src/features/editor/server/

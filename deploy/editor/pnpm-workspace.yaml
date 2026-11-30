@@ -1,0 +1,10 @@
+packages:
+  - '.'
+
+# Older metascraper releases pin native bindings that do not support Node.js 26.
+overrides:
+  re2: 1.27.2
+
+allowBuilds:
+  esbuild: true
+  re2: true

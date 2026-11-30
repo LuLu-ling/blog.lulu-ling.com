@@ -8,7 +8,7 @@
 # Combines dependency installation and build in one stage to preserve pnpm
 # symlink structure (copying node_modules between stages breaks symlinks)
 # =============================================================================
-FROM node:22-alpine AS builder
+FROM node:26.13.1-alpine AS builder
 WORKDIR /app
 
 # Only dynamic builds provide this value. Static builds keep it empty and do not
@@ -17,7 +17,7 @@ ARG KOHARU_SUITE_URL
 ENV KOHARU_SUITE_URL=${KOHARU_SUITE_URL}
 
 # Install the pnpm version used to generate the lockfile
-RUN corepack enable && corepack prepare pnpm@10.28.2 --activate
+RUN npm install --global pnpm@12.23.0
 
 # Copy dependency metadata first (for Docker layer caching)
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
@@ -35,20 +35,20 @@ RUN pnpm build
 # =============================================================================
 # Stage 2a: Dynamic production (Astro Node standalone)
 # =============================================================================
-FROM node:22-alpine AS dynamic
+FROM node:26.13.1-alpine AS dynamic
 WORKDIR /app
 
 ENV HOST=0.0.0.0 \
     PORT=4321 \
     NODE_ENV=production
 
-RUN corepack enable && corepack prepare pnpm@10.28.2 --activate
+RUN npm install --global pnpm@12.23.0
 
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY cms/package.json ./cms/package.json
-# Runtime dependencies only. Ignore the repository's developer-only `prepare`
-# hook (Husky is intentionally absent from this production stage).
-RUN pnpm install --frozen-lockfile --prod --ignore-scripts --filter astro-koharu
+# Skip the developer-only prepare hook, then build approved runtime dependencies.
+RUN pnpm install --frozen-lockfile --prod --ignore-scripts --filter astro-koharu \
+    && pnpm rebuild --pending
 
 COPY --from=builder /app/dist/client ./dist/client
 COPY --from=builder /app/dist/server ./dist/server

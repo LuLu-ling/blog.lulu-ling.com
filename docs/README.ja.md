@@ -95,7 +95,7 @@ pnpm cms
 
 ## ローカルで起動
 
-**Node.js ≥ 22.20.0** と **pnpm 10.28.2** が必要です。要件は [package.json](../package.json) に従います。
+**Node.js ≥ 26.13.1** と **pnpm 12.23.0** が必要です。要件は [package.json](../package.json) に従います。
 
 ```bash
 git clone https://github.com/cosZone/astro-koharu.git

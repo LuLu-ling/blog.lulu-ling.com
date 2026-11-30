@@ -2,9 +2,9 @@
   "name": "koharu-editor-og-runtime",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@10.28.2",
+  "packageManager": "pnpm@12.23.0",
   "engines": {
-    "node": ">=22.20.0"
+    "node": ">=26.13.1"
   },
   "dependencies": {
     "metascraper": "5.49.7",
