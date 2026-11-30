@@ -177,18 +177,18 @@
   padding-inline: 14px;
   border-radius: 999px;
   background-image: var(--gradient-shoka-button);
-  color: #fff;
+  color: hsl(var(--primary-foreground));
   font-weight: 600;
   box-shadow:
-    0 6px 16px -8px rgb(233 84 107 / 0.6),
+    0 6px 16px -8px rgb(var(--brand-shadow) / 0.25),
     0 1px 2px rgb(40 20 40 / 0.1);
 }
 @media (hover: hover) {
   .editor-primary:hover {
-    color: #fff;
+    color: hsl(var(--primary-foreground));
     background-color: transparent;
     box-shadow:
-      0 8px 20px -8px rgb(233 84 107 / 0.75),
+      0 8px 20px -8px rgb(var(--brand-shadow) / 0.35),
       0 1px 2px rgb(40 20 40 / 0.1);
   }
 }

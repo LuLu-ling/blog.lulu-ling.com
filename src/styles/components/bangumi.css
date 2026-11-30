@@ -39,7 +39,7 @@
   padding: 0.125rem 0.625rem 0.125rem 0.5rem;
   border-radius: 0 999px 999px 0;
   background: hsl(var(--badge-primary));
-  color: hsl(var(--primary-foreground));
+  color: hsl(var(--background));
   font-size: 0.75rem;
   font-weight: 700;
   line-height: 1.375rem;

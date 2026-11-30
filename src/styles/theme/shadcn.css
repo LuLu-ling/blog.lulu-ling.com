@@ -1,71 +1,75 @@
 /* shadCN theme - https://ui.shadcn.com/themes */
 @layer base {
   :root {
-    /* Neutrals lean toward the sakura hue so greys and the pink accent read as one palette. */
-    --background: 0 12% 99%;
-    --foreground: 340 10% 18%;
+    /* Misty sky and cream from the avatar: periwinkle hair, warm cream background,
+       peach skin, and a softened sky blue instead of neon cyan. */
+    --background: 38 28% 97.5%;
+    --foreground: 218 20% 19%;
 
-    --card: 0 12% 99%;
-    --card-foreground: 340 12% 12%;
+    --card: 40 30% 99.5%;
+    --card-foreground: 218 20% 17%;
 
-    --popover: 0 12% 99%;
-    --popover-foreground: 340 12% 12%;
+    --popover: 40 30% 99.5%;
+    --popover-foreground: 218 20% 17%;
 
-    --primary: 351 77% 62%;
-    --primary-foreground: 355.7 100% 97.3%;
+    --primary: 204 44% 71%;
+    --primary-foreground: 210 35% 16%;
+    /* Keep the pastel fill separate from the deeper blue used for readable text. */
+    --primary-ink: 208 32% 36%;
 
-    --secondary: 340 22% 95.5%;
-    --secondary-foreground: 340 12% 12%;
+    --secondary: 205 32% 93%;
+    --secondary-foreground: 218 20% 18%;
 
-    --muted: 340 22% 95.5%;
-    --muted-foreground: 340 6% 36%;
+    --muted: 205 25% 94.3%;
+    --muted-foreground: 215 12% 42%;
 
-    --accent: 340 30% 94.5%;
-    --accent-foreground: 340 12% 12%;
+    --accent: 202 35% 92%;
+    --accent-foreground: 218 20% 18%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 340 16% 90%;
-    --input: 340 16% 90%;
-    --ring: 346.8 77.2% 49.8%;
+    --border: 205 20% 87%;
+    --input: 205 20% 87%;
+    --ring: 204 38% 53%;
 
-    --badge-primary: 351 49% 50%;
+    --badge-primary: var(--primary-ink);
 
     --radius: 0.75rem;
   }
 
   .dark {
-    /* Night sakura: plum-indigo neutrals under an unchanged pink accent; text is kept below pure white to cut glare. */
-    --background: 256 18% 13%;
-    --foreground: 300 14% 93%;
+    /* Night sky: muted blue accents avoid a luminous cyan edge against the dark surfaces. */
+    --background: 220 22% 12%;
+    --foreground: 210 18% 92%;
 
-    --card: 256 18% 15%;
-    --card-foreground: 300 14% 93%;
+    --card: 220 20% 14.5%;
+    --card-foreground: 210 18% 93%;
 
-    --popover: 257 20% 16%;
-    --popover-foreground: 300 14% 93%;
+    --popover: 220 20% 15%;
+    --popover-foreground: 210 18% 93%;
 
-    --primary: 350 77% 70%;
-    --primary-foreground: 355.7 100% 97.3%;
+    --primary: 207 35% 65%;
+    --primary-foreground: 220 30% 12%;
+    --primary-ink: 207 32% 72%;
 
-    --secondary: 258 16% 21%;
-    --secondary-foreground: 300 14% 96%;
+    --secondary: 220 18% 20%;
+    --secondary-foreground: 210 18% 93%;
 
-    --muted: 258 16% 21%;
-    --muted-foreground: 262 10% 68%;
+    --muted: 220 18% 19%;
+    --muted-foreground: 215 12% 70%;
 
-    --accent: 258 18% 23%;
-    --accent-foreground: 300 14% 96%;
+    --accent: 220 18% 22%;
+    --accent-foreground: 210 18% 93%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 85.7% 97.3%;
 
-    --border: 258 14% 25%;
-    --input: 258 14% 25%;
-    --ring: 346.8 77.2% 49.8%;
+    --border: 220 15% 24%;
+    --input: 220 15% 24%;
+    --ring: 207 35% 58%;
 
-    --badge-primary: 350 77% 70%;
+    --badge-primary: var(--primary-ink);
 
     --radius: 0.75rem;
   }

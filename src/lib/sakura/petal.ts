@@ -10,10 +10,10 @@ const PETAL_PATH =
 
 /** Tip and base colors per variant; the gradient runs from the notched tip to the base. */
 export const PETAL_COLORS: ReadonlyArray<readonly [tip: string, base: string]> = [
-  ['#ffe6ee', '#ff9ebd'],
-  ['#fff3f7', '#ffb8cc'],
-  ['#ffd9e5', '#f7879f'],
-  ['#fff9fb', '#ffc7d6'],
+  ['#e2edf3', '#a4bfd2'],
+  ['#edf2f5', '#bfd0dc'],
+  ['#dce7ee', '#94b3ca'],
+  ['#eef0f5', '#afbed6'],
 ];
 
 /**

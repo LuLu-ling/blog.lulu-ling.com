@@ -35,7 +35,7 @@ const readState = data ? getPostReadingTime(data) : null;
 const isDraft = import.meta.env.DEV && draft === true;
 
 // 获取横幅图片的 LQIP 样式
-const bannerLqipStyle = compact ? undefined : getLqipStyle('/img/site_header_1920.webp');
+const bannerLqipStyle = compact ? undefined : getLqipStyle(defaultHeroImage);
 
 const locale = getLocaleFromUrl(Astro.url.pathname);
 
@@ -136,11 +136,10 @@ const copyFailedLabel = t(locale, 'common.copyFailed');
         </>
       ) : (
         <>
-          <h2 class="motion-rise shadow-text font-chill-round text-5xl/[1.2]">{siteConfig?.alternate}</h2>
-          <h1 class="motion-rise shadow-text font-chill-round mt-3 text-5xl/[1.2] font-bold tracking-widest" style="--i: 1">
+          <h1 class="motion-rise shadow-text font-chill-round text-5xl/[1.2] font-bold tracking-widest">
             {siteConfig?.title}
           </h1>
-          <p class="motion-rise shadow-text mt-5 text-sm tracking-[0.2em]" style="--i: 2">= {siteConfig?.subtitle} =</p>
+          <p class="motion-rise shadow-text mt-5 text-sm tracking-[0.2em]" style="--i: 1">= {siteConfig?.subtitle} =</p>
         </>
       )
     }
@@ -158,7 +157,7 @@ const copyFailedLabel = t(locale, 'common.copyFailed');
       loading="eager"
       fetchpriority="high"
       decoding="async"
-    /> : <img src={defaultHeroImage} srcset={defaultHeroSrcset} alt="" class="h-full w-full object-cover" width="1928" height="1080" sizes="100vw" loading="eager" fetchpriority="high" decoding="async" />}
+    /> : <img src={defaultHeroImage} srcset={defaultHeroSrcset} alt="" class="h-full w-full object-cover" width="1920" height="1080" sizes="100vw" loading="eager" fetchpriority="high" decoding="async" />}
   </div>
   <WaveSvg />
 </div>

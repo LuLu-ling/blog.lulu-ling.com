@@ -11,14 +11,14 @@
 # Site Basic Information
 # =============================================================================
 site:
-  title: 余弦の博客 # 网站名称
-  alternate: cosine # 网站英文名称 用于页脚、Logo、@ handle 等
+  title: LuLu-lingの博客 # 网站名称
+  alternate: LuLu-ling # 网站英文名称 用于页脚、Logo、@ handle 等
   subtitle: WA 的一声就哭了 # 网站副标题
-  name: cos # 作者名称 - 请修改为你的名字
-  description: 一个基于 Astro 的现代化博客主题 # 网站描述
+  name: LuLu-ling # 作者名称 - 请修改为你的名字
+  description: ！？庐庐？！ # 网站描述
   avatar: /img/avatar.webp # 网站头像
   showLogo: false # 是否显示图形 Logo；默认显示站点名称，启用后可替换 src/assets/svg/logo.svg
-  author: Author # 作者名称 - 请修改为你的名字
+  author: LuLu-ling # 作者名称 - 请修改为你的名字
   url: https://koharu.cosine.ren # 站点 URL 用于 RSS 和 SEO
   defaultOgImage: /img/avatar.webp # 默认 Open Graph 图片
   startYear: 2024 # 建站年份
@@ -166,13 +166,21 @@ featuredSeries:
 # -----------------------------------------------------------------------------
 social:
   github:
-    url: https://github.com/your-username # 替换为你的 GitHub 链接
+    url: https://github.com/LuLu-ling # GitHub 主页
     icon: ri:github-fill # Remix Icon 的 GitHub 图标
     color: '#191717' # (可选) 图标颜色
   email:
-    url: mailto:your@email.com # 替换为你的邮箱，需加 mailto: 前缀
+    url: mailto:LuLu-ling@outlook.com # 邮箱需加 mailto: 前缀
     icon: ri:mail-line
     color: '#55acd5'
+  bilibili:
+    url: https://space.bilibili.com/1476100153
+    icon: ri:bilibili-fill
+    color: '#da708a'
+  x:
+    url: https://x.com/LuLu_ling_0712
+    icon: ri:twitter-x-fill
+    color: '#4b9ae4'
   rss:
     url: /rss.xml # 站内 RSS 订阅地址
     icon: ri:rss-line
@@ -180,14 +188,6 @@ social:
   # -------------------------------------------------------------------------
   # 以下是更多可选的社交平台配置示例，取消注释并修改即可启用：
   # -------------------------------------------------------------------------
-  # twitter:
-  #   url: https://x.com/your-handle
-  #   icon: ri:twitter-fill
-  #   color: '#4b9ae4'
-  # bilibili:
-  #   url: https://space.bilibili.com/your-id
-  #   icon: ri:bilibili-fill
-  #   color: '#da708a'
   # zhihu:
   #   url: https://www.zhihu.com/people/your-id
   #   icon: ri:zhihu-fill
@@ -221,16 +221,7 @@ social:
 #   - description: (可选) 分组说明
 # -----------------------------------------------------------------------------
 friends:
-  groups:
-    - id: familiar
-      title: 熟人
-      description: 常有交流、彼此熟悉的朋友。
-    - id: community
-      title: 友链小伙伴
-      description: 通过博客结识、交换友链的小伙伴。
-    - id: following
-      title: 单向关注
-      description: 喜欢阅读、推荐给大家的博客。
+  groups: [] # 不分组，所有友链统一平铺展示
   intro:
     title: 友情链接 # 页面标题
     subtitle: 欢迎交换友链！ # 页面副标题
@@ -242,64 +233,20 @@ friends:
         owner: 你的昵称 # 昵称
         desc: 站点简介 # 站点简介
         image: https://your-blog.com/avatar.jpg # 头像链接
-        color: "#ffc0cb" # 主题色（可选）
-  data: # 友链列表；同组内按这里的顺序展示
-    - site: 余弦の博客
-      url: https://blog.cosine.ren
-      owner: cos
-      desc: FE / ACG / 手工 / 深色模式强迫症 / INFP / 兴趣广泛养两只猫的老宅女 / remote
-      image: https://blog.cosine.ren/img/avatar.webp
-      color: '#ed788b'
-      group: familiar
-    - site: 示例博客 A
-      url: https://example-a.com
-      owner: Alice
-      desc: 一个热爱技术的开发者
-      image: https://api.dicebear.com/7.x/avataaars/svg?seed=Alice
-      color: '#BEDCFF'
-      group: familiar
-    - site: 示例博客 B
-      url: https://example-b.com
-      owner: Bob
-      desc: 分享生活与技术的小站
-      image: https://api.dicebear.com/7.x/avataaars/svg?seed=Bob
-      color: '#FBC1CC'
-      group: community
-    - site: 示例博客 C
-      url: https://example-c.com
-      owner: Carol
-      desc: 记录学习与成长的地方
-      image: https://api.dicebear.com/7.x/avataaars/svg?seed=Carol
-      color: '#ABDCFF'
-      group: community
-    - site: 示例博客 D
-      url: https://example-d.com
-      owner: Dave
-      desc: 喜欢折腾键盘和终端
-      image: https://api.dicebear.com/7.x/avataaars/svg?seed=Dave
-      color: '#C8E6C9'
-      group: community
-    - site: 示例博客 E
-      url: https://example-e.com
-      owner: Eve
-      desc: 设计、插画与日常碎碎念
-      image: https://api.dicebear.com/7.x/avataaars/svg?seed=Eve
-      color: '#E1BEE7'
-      group: following
-    - site: 示例博客 F
-      url: https://example-f.com
-      owner: Frank
-      desc: 长文写作与阅读笔记
-      image: https://api.dicebear.com/7.x/avataaars/svg?seed=Frank
-      color: '#FFE0B2'
-      group: following
-    # 不写 group（或写了不存在的分组 id）的友链会归入最后的「未分组」
-    - site: 示例博客 G
-      url: https://example-g.com
-      owner: Grace
-      desc: 还没想好放在哪一组的新朋友
-      image: https://api.dicebear.com/7.x/avataaars/svg?seed=Grace
-      color: '#B2EBF2'
+        color: "#66ccff" # 主题色（可选）
+  data: # 友链列表；按这里的顺序统一展示
+    - site: 盐林格勒
+      url: https://ski.ink
+      owner: SALTWOOD
+      desc: 卷土重来未可知
+      image: /img/friends/saltwood.webp
+      color: '#d9a441'
+    - site: 竹纸
+      url: https://paperzhu.com
+      owner: PaperZhu
+      desc: 你好，这里是竹纸。欢迎随便看看。
+      image: /img/friends/paperzhu.webp
+      color: '#7fa3e6'
 
 # =============================================================================
 # Announcements
@@ -579,10 +526,6 @@ navigation:
     icon: ri:home-heart-fill # 图标
   # - name: 书摘
   #   path: /reading
-  - name: 周刊
-    nameKey: nav.weekly
-    path: /weekly
-    icon: ri:newspaper-line
   # Optional explicit Moments position. When omitted, enabled Moments is inserted after Archives.
   # - feature: moments
   #   icon: ri:chat-smile-3-fill
@@ -610,10 +553,6 @@ navigation:
     nameKey: nav.about
     path: /about
     icon: fa6-regular:circle-user
-  - name: 歌单
-    nameKey: nav.music
-    path: /music
-    icon: ri:music-2-fill
   - name: 写作室
     path: /editor
     localeIndependent: true
@@ -842,10 +781,12 @@ christmas:
 #   label: 导航显示名称（可选，默认：追番）
 #   icon: 导航图标，Iconify 格式（可选，默认：ri:bilibili-fill）
 # -----------------------------------------------------------------------------
-bangumi:
-  userId: cosine
-  # label: 追番
-  # icon: ri:bilibili-fill
+# 追番默认关闭，因为原来的 userId 指向主题作者的 Bangumi 账号。
+# 填入你自己的 Bangumi 用户名或数字 ID 后取消下面几行的注释即可启用。
+# bangumi:
+#   userId: your-bangumi-id
+#   # label: 追番
+#   # icon: ri:bilibili-fill
 
 # =============================================================================
 # Development Tools (Dev Only)

@@ -33,7 +33,7 @@ export default {
         gray: {
           400: 'hsl(var(--grey-4))',
         },
-        logo: '#e91e63',
+        logo: 'hsl(var(--primary))',
         mandy: {
           50: '#fef2f3',
           100: '#fde6e8',

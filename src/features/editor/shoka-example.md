@@ -336,12 +336,12 @@ $$
 
 ```markdown
 {% links %}
-- site: 余弦の博客
-  url: https://blog.cosine.ren
-  owner: cos
-  desc: FE / ACG / 手工
-  image: https://blog.cosine.ren/img/avatar.webp
-  color: '#ed788b'
+- site: LuLu-ling 的博客
+  url: https://your-blog.com
+  owner: LuLu-ling
+  desc: 记录技术与生活
+  image: https://your-blog.com/avatar.jpg
+  color: '#66ccff'
 - site: 示例博客
   url: https://example.com
   owner: Alice
@@ -352,12 +352,12 @@ $$
 ```
 
 {% links %}
-- site: 余弦の博客
-  url: https://blog.cosine.ren
-  owner: cos
-  desc: FE / ACG / 手工
-  image: https://blog.cosine.ren/img/avatar.webp
-  color: '#ed788b'
+- site: LuLu-ling 的博客
+  url: https://your-blog.com
+  owner: LuLu-ling
+  desc: 记录技术与生活
+  image: https://your-blog.com/avatar.jpg
+  color: '#66ccff'
 - site: 示例博客
   url: https://example.com
   owner: Alice

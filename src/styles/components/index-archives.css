@@ -89,7 +89,7 @@
   inset: 50% auto auto 50%;
   width: 10px;
   height: 12px;
-  background: hsl(var(--primary-foreground) / 0.9);
+  background: hsl(0 0% 100% / 0.85);
   mask: var(--petal-mask) center / contain no-repeat;
   transform: translate(-50%, -50%) rotate(-18deg);
 }

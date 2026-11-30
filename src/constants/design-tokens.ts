@@ -18,6 +18,7 @@ export const colors = {
   primary: {
     DEFAULT: 'hsl(var(--primary))',
     foreground: 'hsl(var(--primary-foreground))',
+    ink: 'hsl(var(--primary-ink))',
   },
 
   // Secondary colors
@@ -42,11 +43,11 @@ export const colors = {
     foreground: 'hsl(var(--warning-foreground))',
   },
 
-  // Shoka theme accent (replaces hardcoded #E95469)
+  // Shoka theme accent (sky blue; replaces the old pink)
   shoka: {
-    DEFAULT: '#E95469',
-    light: '#FF6B7A',
-    dark: '#D63F55',
+    DEFAULT: 'hsl(var(--primary))',
+    light: '#B6CDDC',
+    dark: '#6E92AD',
   },
 
   // Theme toggle colors
@@ -213,11 +214,11 @@ export const shadows = {
   // Custom shadows from project
   card: '0 0.625rem 1.875rem rgba(90, 97, 105, 0.12)',
   'card-darker': '0 0.625rem 1.875rem rgba(90, 97, 105, 0.2)',
-  'shoka-button': '0px 0px 16px 0px rgb(233, 84, 105, 0.8)',
+  'shoka-button': '0px 0px 16px 0px rgb(var(--brand-shadow) / 0.24)',
 
-  // Sakura-tinted elevation for floating controls
-  'sakura-sm': '0 6px 16px -8px rgb(233 84 107 / 0.45), 0 2px 6px -3px rgb(40 20 40 / 0.12)',
-  'sakura-md': '0 10px 24px -10px rgb(233 84 107 / 0.55), 0 3px 8px -4px rgb(40 20 40 / 0.14)',
+  // Soft blue-grey elevation for floating controls
+  'sakura-sm': '0 6px 16px -8px rgb(var(--brand-shadow) / 0.2), 0 2px 6px -3px rgb(20 30 50 / 0.1)',
+  'sakura-md': '0 10px 24px -10px rgb(var(--brand-shadow) / 0.3), 0 3px 8px -4px rgb(20 30 50 / 0.12)',
 } as const;
 
 /**
