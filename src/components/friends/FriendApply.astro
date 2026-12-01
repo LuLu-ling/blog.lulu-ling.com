@@ -1,0 +1,46 @@
+---
+import SakuraSVG from '@components/svg/SakuraSvg';
+import { friendsApplyUrl, friendsIntro } from '@constants/friends-config';
+import { Icon } from 'astro-icon/components';
+import { defaultLocale, t } from '@/i18n';
+
+interface Props {
+  locale?: string;
+}
+
+const { locale = defaultLocale } = Astro.props;
+const example = friendsIntro.exampleYaml?.trim();
+---
+
+<div class="mb-4 w-full">
+  <div class="relative overflow-hidden rounded-3xl border border-border bg-card p-6 shadow-sm">
+    <div class="absolute -top-6 -right-6 h-24 w-24 rounded-full bg-primary/10" aria-hidden="true"></div>
+    <div class="absolute -bottom-6 -left-6 h-24 w-24 rounded-full bg-primary/5" aria-hidden="true"></div>
+
+    <div class="relative z-10 flex flex-col gap-4">
+      <div>
+        <h2 class="mb-2 flex items-center gap-2 font-black text-2xl text-foreground">
+          <SakuraSVG className="size-6 animate-spin text-primary duration-10000" />
+          {t(locale, 'friends.applyTitle')}
+        </h2>
+        <p class="font-medium text-muted-foreground text-sm">{friendsIntro.applyDesc}</p>
+      </div>
+
+      {example && (
+        <pre class="overflow-x-auto rounded-xl border-2 border-border bg-muted/60 p-4 font-mono text-foreground/80 text-xs leading-relaxed">{example}</pre>
+      )}
+
+      {friendsApplyUrl && (
+        <a
+          href={friendsApplyUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-primary font-bold text-primary-foreground text-sm transition-transform hover:-translate-y-0.5 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+        >
+          <Icon name="ri:github-fill" class="size-4" aria-hidden="true" />
+          {t(locale, 'friends.applyIssue')}
+        </a>
+      )}
+    </div>
+  </div>
+</div>

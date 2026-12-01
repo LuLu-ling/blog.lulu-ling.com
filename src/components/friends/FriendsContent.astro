@@ -1,6 +1,6 @@
 ---
 import PageIntro from '@components/common/PageIntro.astro';
-import FriendRequestForm from '@components/friends/FriendRequestForm';
+import FriendApply from '@components/friends/FriendApply.astro';
 import FriendsGrid from '@components/friends/FriendsGrid.astro';
 import { friendsData } from '@constants/friends-config';
 import { Comment } from '@/components/comment';
@@ -16,7 +16,7 @@ const { locale = defaultLocale } = Astro.props;
   <PageIntro className="page-intro-flush" stats={[{ value: friendsData.length, label: t(locale, 'friends.countUnit') }]} />
   <FriendsGrid locale={locale} />
   <div class="mb-4">
-    <FriendRequestForm locale={locale} client:visible />
+    <FriendApply locale={locale} />
     <Comment />
   </div>
 </div>

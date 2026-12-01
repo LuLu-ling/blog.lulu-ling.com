@@ -150,7 +150,7 @@ export const uiStrings: UIStrings = {
   'friends.previewTitle': 'Config Preview',
   'friends.copyConfig': 'Copy Config',
   'friends.copiedConfig': 'Copied!',
-  'friends.hint': 'Tip: Copy the code above and paste it in the comment section below.',
+  'friends.applyIssue': 'Open a GitHub issue',
 
   // ── Code Block ──────────────────────────────────────────────
   'code.copy': 'Copy code',

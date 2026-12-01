@@ -13,5 +13,8 @@ export const friendsIntro: FriendsIntro = yamlConfig.friends?.intro ?? {
   title: 'Friends',
   subtitle: '',
   applyTitle: 'Apply for friend link',
-  applyDesc: 'Leave a comment with the following format',
+  applyDesc: 'Copy the format below and open a GitHub issue',
 };
+
+/** Destination of the apply button; hidden when unset. */
+export const friendsApplyUrl: string | undefined = yamlConfig.friends?.intro?.applyUrl;

@@ -128,6 +128,7 @@ export interface FriendsIntro {
   subtitle?: string;
   applyTitle?: string;
   applyDesc?: string;
+  applyUrl?: string;
   exampleYaml?: string;
 }
 

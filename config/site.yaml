@@ -206,6 +206,7 @@ social:
 #   subtitle: 页面副标题
 #   applyTitle: 申请区块标题
 #   applyDesc: 申请说明文字
+#   applyUrl: 申请按钮的跳转地址，通常填 GitHub 的 .../issues/new；不填则不显示按钮
 #   exampleYaml: 申请格式示例（YAML 格式）
 # data: 友链列表数组
 #   - site: 站点名称
@@ -226,14 +227,15 @@ friends:
     title: 友情链接 # 页面标题
     subtitle: 欢迎交换友链！ # 页面副标题
     applyTitle: 申请友链 # 申请区块标题
-    applyDesc: 请在本页留言，格式如下 # 申请说明
+    applyDesc: 请在 Github 提交 Issue，格式如下 # 申请说明
+    applyUrl: https://github.com/LuLu-ling/blog.lulu-ling.com/issues/new # 申请入口（GitHub Issue 新建页）
     exampleYaml: | # 申请格式示例，会显示在页面上
-      - site: 你的博客名称 # 站点名称
-        url: https://your-blog.com/ # 站点网址
-        owner: 你的昵称 # 昵称
-        desc: 站点简介 # 站点简介
-        image: https://your-blog.com/avatar.jpg # 头像链接
-        color: "#66ccff" # 主题色（可选）
+      site: 你的博客名称
+      url: https://your-blog.com/
+      owner: 你的昵称
+      desc: 站点简介
+      image: https://your-blog.com/avatar.jpg
+      color: "#66ccff"
   data: # 友链列表；按这里的顺序统一展示
     - site: 盐林格勒
       url: https://ski.ink
