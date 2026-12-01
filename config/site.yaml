@@ -13,7 +13,7 @@
 site:
   title: LuLu-lingの博客 # 网站名称
   alternate: LuLu-ling # 网站英文名称 用于页脚、Logo、@ handle 等
-  subtitle: WA 的一声就哭了 # 网站副标题
+  subtitle: 不识辞庐真面目，只缘身在辞庐中 # 网站副标题
   name: LuLu-ling # 作者名称 - 请修改为你的名字
   description: ！？庐庐？！ # 网站描述
   avatar: /img/avatar.webp # 网站头像
@@ -244,7 +244,7 @@ friends:
     - site: 竹纸
       url: https://paperzhu.com
       owner: PaperZhu
-      desc: 你好，这里是竹纸。欢迎随便看看。
+      desc: 欢迎随便看看
       image: /img/friends/paperzhu.webp
       color: '#7fa3e6'
 
